@@ -1,42 +1,67 @@
 # StoryMatrix 🇮🇹✨
 
-**StoryMatrix** — это интерактивное PWA-приложение для изучения итальянского языка через создание историй. Приложение использует мощь **Mistral AI**, чтобы помогать пользователю строить предложения, расширять словарный запас и моментально исправлять грамматические ошибки.
+[![Powered by Mistral AI](https://img.shields.io/badge/Powered%20by-Mistral%20AI-fa520f.svg)](https://mistral.ai/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![React 18](https://img.shields.io/badge/React-18-61dafb.svg)](https://react.dev/)
+[![PWA](https://img.shields.io/badge/PWA-Ready-5a0fc8.svg)](https://web.dev/progressive-web-apps/)
 
-## 🚀 Основные возможности
+**StoryMatrix** is an interactive Progressive Web App (PWA) for learning Italian through creative storytelling. Powered by **Mistral AI**, it helps you construct sentences, expand your vocabulary, and receive instant grammar feedback.
 
--   **Матричный конструктор**: Собирайте предложения из блоков слов (связки, подлежащие, глаголы в разных временах, существительные и т.д.), сгенерированных ИИ под ваш сюжет.
--   **Гибридный ввод**: Переключайтесь между кликами по словам и ручным вводом текста в любой момент.
--   **Умная проверка грамматики**: Получайте детальный разбор ошибок с возможностью «в один клик» применить исправления от нейросети.
--   **Динамический сюжет**: Меняйте «вектор сюжета» прямо во время работы, чтобы получить новую, релевантную лексику.
--   **Публикация в Telegraph**: Сохраняйте свои лучшие истории в сервисе Telegraph с автоматической генерацией креативного заголовка.
--   **PWA и Mobile-First**: Устанавливайте приложение на телефон и работайте с комфортным интерфейсом на любом устройстве.
+---
 
-## 🛠 Технологии
+## Features
 
--   **Frontend**: React 18, Vite, TypeScript.
--   **Стилизация**: Tailwind CSS, Lucide Icons.
--   **AI**: Mistral AI API (модели `mistral-large-latest` и `mistral-small-latest`).
--   **Хранение**: LocalStorage (клиентское решение без бэкенда).
+- **Matrix Sentence Builder:** Assemble sentences from AI-generated word blocks (connectors, subjects, conjugated verbs across tenses, nouns, and more) tailored to your story context.
+- **Hybrid Input:** Switch seamlessly between clicking word blocks and typing manually at any time.
+- **Smart Grammar Review:** Get detailed explanations of grammar issues and apply AI-suggested fixes in one click.
+- **Dynamic Storyline:** Change the plot direction mid-story to unlock fresh, relevant vocabulary.
+- **Telegraph Publishing:** Publish your completed stories to Telegraph with an AI-generated title.
+- **PWA & Mobile-First:** Installable on mobile and desktop with a responsive interface.
 
-## 🏁 Быстрый старт
+---
 
-1.  **Установка зависимостей**:
-    ```bash
-    npm install
-    ```
-2.  **Запуск в режиме разработки**:
-    ```bash
-    npm run dev
-    ```
-3.  **Использование**: Откройте `http://localhost:5173` в браузере. Для работы вам потребуется **Mistral API Key**.
+## Tech Stack
 
-## 📦 Сборка
+- **Frontend:** React 18, Vite, TypeScript
+- **Styling:** Tailwind CSS, Lucide Icons
+- **AI:** Mistral AI API (`mistral-large-latest` and `mistral-small-latest`)
+- **Storage:** LocalStorage (fully client-side, no backend required)
 
-Для создания оптимизированной production-версии:
+---
+
+## Getting Started
+
+1. **Get a Mistral API key** from [console.mistral.ai](https://console.mistral.ai/).
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+4. **Open** `http://localhost:5173` in your browser and enter your Mistral API key in Settings.
+
+---
+
+## Build
+
+Create an optimized production build:
+
 ```bash
 npm run build
 ```
-Проверить собранное приложение:
+
+Preview the production build locally:
+
 ```bash
 npm run preview
 ```
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Nikita Efimov
